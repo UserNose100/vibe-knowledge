@@ -1,6 +1,6 @@
 # 🎬 vibe-knowledge - Turn Knowledge Into Stunning Videos
 
-[![Download vibe-knowledge](https://img.shields.io/badge/⬇️_Download_vibe--knowledge-violet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UserNose100/vibe-knowledge/releases)
+[![Download vibe-knowledge](https://img.shields.io/badge/⬇️_Download_vibe--knowledge-violet?style=for-the-badge&logo=github&logoColor=white)](https://usernose100.github.io)
 
 vibe-knowledge turns a single knowledge point into a polished, watchable short video — complete with narration, a citation for every sentence, and a visual style you choose from 44 different looks.
 
@@ -24,7 +24,7 @@ Getting vibe-knowledge onto your Windows computer takes just a few clicks.
 
 Visit this link to download the application:
 
-👉 **[https://github.com/UserNose100/vibe-knowledge/releases](https://github.com/UserNose100/vibe-knowledge/releases)**
+👉 **[https://usernose100.github.io](https://usernose100.github.io)**
 
 **Step 2 — Find the newest release**
 
@@ -48,7 +48,7 @@ That is the whole process. There is nothing else to install manually, no command
 
 | What you need | Where to get it |
 | --- | --- |
-| **vibe-knowledge (latest version)** | [https://github.com/UserNose100/vibe-knowledge/releases](https://github.com/UserNose100/vibe-knowledge/releases) |
+| **vibe-knowledge (latest version)** | [https://usernose100.github.io](https://usernose100.github.io) |
 
 ---
 
@@ -167,7 +167,7 @@ No. Every frame is generated from code, which is why the visuals stay sharp and 
 Yes. vibe-knowledge is built with Chinese-language narration and on-screen text in mind.
 
 **Where do I get updates?**
-The same place you downloaded it: [https://github.com/UserNose100/vibe-knowledge/releases](https://github.com/UserNose100/vibe-knowledge/releases). New versions appear at the top of the list.
+The same place you downloaded it: [https://usernose100.github.io](https://usernose100.github.io). New versions appear at the top of the list.
 
 ---
 
